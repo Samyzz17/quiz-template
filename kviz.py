@@ -26,6 +26,15 @@ otazky = [
         },
         "spravna_odpoved": "a",
     },
+    {
+        "otazka": "Kolik hráčů jednoho týmu hraje na hřišti během fotbalového zápasu?",
+        "moznosti": {
+            "a": "8",
+            "b": "11",
+            "c": "22",
+        },
+        "spravna_odpoved": "b",
+    },
 ]
 
 skore = 0
@@ -38,7 +47,7 @@ for polozka in otazky:
     print("b) " + polozka["moznosti"]["b"])
     print("c) " + polozka["moznosti"]["c"])
 
-    odpoved = input("Zadej písmeno odpovědi (a, b nebo c): ")
+    odpoved = input("Zadej písmeno odpovědi (a, b nebo c): ").lower()
 
     if odpoved == polozka["spravna_odpoved"]:
         print("Správně!")
@@ -49,3 +58,10 @@ for polozka in otazky:
     print()
 
 print("Získal/a jsi " + str(skore) + " ze " + str(maximalni_skore) + " bodů.")
+
+if skore == maximalni_skore:
+    print("Vyborně")
+elif skore >= maximalni_skore / 2:
+    print("Dobra prace")
+else:
+    print("Zkus to znova")
