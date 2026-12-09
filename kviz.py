@@ -1,3 +1,6 @@
+jmeno = input("Zadej své jméno: ")
+print("Vítej, " + jmeno + "!")
+
 otazky = [
     {
         "otazka": "Co znamená zkratka CPU?",
@@ -35,6 +38,15 @@ otazky = [
         },
         "spravna_odpoved": "b",
     },
+    {
+        "otazka": "Kolik metrů měří délka fotbalového hřiště, na kterém hrají profesionální hráči?",
+        "moznosti": {
+            "a": "75 m",
+            "b": "120 m",
+            "c": "100 m",
+        },
+        "spravna_odpoved": "c",
+    },
 ]
 
 skore = 0
@@ -55,6 +67,7 @@ for polozka in otazky:
     else:
         print("Špatně!")
 
+    print("Tvoje skóre: " + str(skore) + " ze " + str(maximalni_skore) + " bodů.")
     print()
 
 print("Získal/a jsi " + str(skore) + " ze " + str(maximalni_skore) + " bodů.")
